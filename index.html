@@ -17,7 +17,12 @@
 <body>
 
 <h1>I am Lore </h1>
-<img src="notdisguised.jpeg" width="200">
+<audio id="song" src="monkenoises.wav"
+onplay="document.getElementById('picture').src='notdisguised2.jpg'"
+onended="document.getElementById('picture').src='notdisguised.jpeg'">
+</audio>
+<img id="picture" src="notdisguised.jpeg" width="200"
+onclick="document.getElementById('song').play()">
 <p>The greatest wizard that ever lived...</p>
 
 </body>
